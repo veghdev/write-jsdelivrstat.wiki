@@ -97,7 +97,7 @@ Parameters:
  - `startDate`: start date of the statistics
  - `endDate`: end date of the statistics
 
-#### Example - Get npm statistics between `2022-03-01` and `2022-04-10`
+#### Example - Get jsdelivr statistics between `2022-03-01` and `2022-04-10`
 
 ```js
 const WriteJsdelivrStat = require("write-jsdelivrstat").default;
